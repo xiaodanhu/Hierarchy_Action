@@ -1,0 +1,4 @@
+output/
+wandb/
+qwenvl/data/__pycache__/
+qwenvl/train/__pycache__/
