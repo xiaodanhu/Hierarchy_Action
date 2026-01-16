@@ -2,3 +2,6 @@ output/
 wandb/
 qwenvl/data/__pycache__/
 qwenvl/train/__pycache__/
+slurm-*.out
+slurm-*.err
+test_data_loading.py

@@ -18,7 +18,7 @@ import os
 # Suppress FFmpeg/libav warnings before any other imports
 os.environ["FFREPORT"] = "file=/dev/null:level=quiet"
 os.environ["LIBAV_LOG_LEVEL"] = "quiet"
-os.environment["AV_LOG_FORCE_NOCOLOR"] = "1"
+os.environ["AV_LOG_FORCE_NOCOLOR"] = "1"
 
 import json
 import logging
@@ -96,7 +96,7 @@ class SaveConfigCallback(TrainerCallback):
                 with open(config_path, "w") as f:
                     json.dump(config_dict, f, indent=2, default=str)
                 
-                if state.is_world_process_zero():
+                if state.is_world_process_zero:
                     print(f"Saved tokenizer (with {len(self.tokenizer)} tokens), processor and training config to {checkpoint_dir}")
         return control
 

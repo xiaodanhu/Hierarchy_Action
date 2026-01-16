@@ -13,7 +13,7 @@ logging.getLogger("libav").setLevel(logging.ERROR)
 
 try:
     import av
-    av.logging.set_level(av.longing.PANIC)
+    av.logging.set_level(av.logging.PANIC)
 except ImportError:
     pass
 

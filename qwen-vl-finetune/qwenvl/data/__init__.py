@@ -1,4 +1,5 @@
 import re
+import os
 
 # Define placeholders for dataset paths
 CAMBRIAN_737K = {
@@ -27,8 +28,8 @@ VIDEOCHATGPT = {
 }
 
 FINEGYM = {
-    "annotation_path": "/taiga/illinois/eng/ece/n-ahuja/xiaodan/dataset/FineGym/finegym_qwen/annotation/Dec16/gym99_train_instruct.txt",
-    "data_path": "/taiga/illinois/eng/ece/n-ahuja/xiaodan/dataset/FineGym/finegym_qwen/videos_Dec16",
+    "annotation_path": "/projects/bbqq/xiaodan/FineGym/finegym_qwen/annotation/Dec16/gym99_train_instruct.txt",
+    "data_path": "/projects/bbqq/xiaodan/FineGym/finegym_qwen/videos_Dec16",
 }
 
 data_dict = {
